@@ -1,6 +1,6 @@
 {
-  "version": "0.2.4",
-  "notes": "一些其他的改进与错误修复",
+  "version": "0.2.5",
+  "notes": "新增 PE 精简版：体积约为完整版的五分之一，适合重装或备份这台电脑；PE 中不能联网。第一次需要 PE 时可以选择精简版或完整版，之后可在“设置”中更改。\n修复使用命令行经 PE 安装时，程序在准备附带文件阶段意外退出的问题。\n一些其他的改进与错误修复。",
   "download_url": "https://github.com/HikAr131/1UOSAUTO-release/releases/latest",
-  "published": "2026-11-28"
+  "published": "2026-12-03"
 }
